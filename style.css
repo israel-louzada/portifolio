@@ -1,0 +1,44 @@
+/* Portfólio — Israel Louzada. Cores e fontes ficam nas variáveis abaixo. */
+:root{--bg:#12151a;--panel:#1a1f26;--line:#2a313b;--text:#e6e9ee;--muted:#9aa4b2;--accent:#4d8dff;--board:#e9ecef;
+--font:"Hanken Grotesk",system-ui,-apple-system,"Segoe UI",sans-serif;--mono:ui-monospace,"JetBrains Mono",Consolas,monospace}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);font:400 1.0625rem/1.65 var(--font)}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--accent)}a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.skip{position:absolute;left:-999px}.skip:focus{left:1rem;top:1rem;background:var(--accent);color:#000;padding:.5rem 1rem;z-index:9}
+.wrap{max-width:68rem;margin:0 auto;padding:0 1.5rem}
+header.top{position:sticky;top:0;background:rgba(18,21,26,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);z-index:5}
+header.top .wrap{display:flex;justify-content:space-between;align-items:center;height:3.5rem;gap:1rem}
+header.top b{font-weight:700}nav a{color:var(--muted);text-decoration:none;margin-left:1.25rem;font-size:.95rem}nav a:hover{color:var(--text)}
+section{padding:5rem 0;border-top:1px solid var(--line)}
+h1{font-size:clamp(2.6rem,7vw,4.6rem);line-height:1.02;margin:0 0 .75rem;letter-spacing:-.03em}
+h2{font-size:clamp(1.7rem,4vw,2.3rem);margin:0 0 2rem;letter-spacing:-.02em}
+h3{font-size:1.25rem;margin:2rem 0 .5rem}
+p{max-width:62ch;margin:0 0 1rem}.muted{color:var(--muted)}
+.hero{position:relative;overflow:hidden;padding:7rem 0 6rem;border:0}
+.hero svg{position:absolute;right:-4rem;top:2rem;width:min(46rem,90%);opacity:.55;pointer-events:none}
+.hero svg path{fill:none;stroke:var(--accent);stroke-width:3;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:1200;stroke-dashoffset:1200;animation:trace 3.2s ease-out .3s forwards}
+.hero svg circle{fill:var(--bg);stroke:var(--accent);stroke-width:3}
+@keyframes trace{to{stroke-dashoffset:0}}
+.hero .wrap{position:relative}.sub{font-size:1.25rem;color:var(--accent);font-weight:600;margin-bottom:1.5rem}
+.btn{display:inline-block;padding:.75rem 1.4rem;border-radius:6px;border:1px solid var(--accent);text-decoration:none;font-weight:600;margin:.5rem .75rem 0 0}
+.btn.fill{background:var(--accent);color:#06101f}
+.proj{display:grid;grid-template-columns:1.1fr 1fr;gap:2.5rem;align-items:start;padding:2.5rem 0;border-top:1px solid var(--line)}
+.proj:first-of-type{border:0;padding-top:0}
+.photo{margin:0 0 .75rem}.photo img{border-radius:6px}.photo figcaption{color:var(--muted);font-size:.85rem;padding:.4rem .25rem 0}
+.sheet{background:var(--board);border-radius:6px;padding:.75rem}
+.sheet+.sheet{margin-top:.75rem}.sheet figcaption{color:#3a424d;font-size:.85rem;padding:.4rem .25rem 0}
+.ph{border:1px dashed var(--accent);border-radius:6px;padding:1.25rem;color:var(--muted);font-size:.95rem;margin-top:.75rem}
+dl{display:grid;grid-template-columns:8.5rem 1fr;gap:.35rem 1rem;margin:1rem 0;font-size:.97rem}dt{color:var(--muted)}dd{margin:0}
+.tag{display:inline-block;border:1px solid var(--line);border-radius:4px;padding:.1rem .6rem;font-size:.85rem;margin:0 .35rem .35rem 0;color:var(--muted)}
+pre{background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:1rem;overflow-x:auto;font:.85rem/1.5 var(--mono)}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));gap:1.5rem}
+.cols>div{background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:1.25rem}.cols h3{margin-top:0;font-size:1.05rem}
+ul.clean{margin:0;padding-left:1.1rem}ul.clean li{margin:.3rem 0}
+table{border-collapse:collapse;width:100%;font-size:.95rem}td,th{text-align:left;padding:.6rem .75rem;border-bottom:1px solid var(--line);vertical-align:top}th{color:var(--muted);font-weight:500}
+.pend{background:rgba(77,141,255,.14);padding:0 .35rem;border-radius:3px}
+footer{padding:2rem 0;border-top:1px solid var(--line);color:var(--muted);font-size:.9rem}
+@media(max-width:52rem){.proj{grid-template-columns:1fr}nav a{margin-left:.8rem}dl{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.hero svg path{animation:none;stroke-dashoffset:0}}
+input{background:var(--panel);border:1px solid var(--line);color:var(--text);border-radius:6px;padding:.6rem .8rem;font:inherit;width:6rem}
+button.btn{font:inherit;font-weight:600;cursor:pointer}#msg{color:var(--muted);margin:.5rem 0 0}
