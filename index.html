@@ -365,7 +365,8 @@ document.getElementById('phone-q').textContent='Quanto é '+a+' + '+b+'?';
 f.addEventListener('submit',function(e){
 e.preventDefault();
 if(+document.getElementById('phone-ans').value===a+b){
-document.getElementById('phone-box').innerHTML='<p><strong>Telefone / WhatsApp:</strong> <a href="https://wa.me/5531997749006" target="_blank" rel="noopener noreferrer">(31) 99774-9006</a></p><p class="muted">Mensagens pelo WhatsApp a qualquer horário. Ligações telefônicas somente fora do horário comercial.</p>';
+var n=atob('NTUzMTk5Nzc0OTAwNg=='),p=atob('KDMxKSA5OTc3NC05MDA2');
+document.getElementById('phone-box').innerHTML='<p><strong>Telefone / WhatsApp:</strong> <a href="https://wa.me/'+n+'" target="_blank" rel="noopener noreferrer">'+p+'</a></p><p class="muted">Mensagens pelo WhatsApp a qualquer horário. Ligações telefônicas somente fora do horário comercial.</p>';
 }else{
 document.getElementById('phone-msg').textContent='Resposta incorreta. Tente de novo.';
 }
