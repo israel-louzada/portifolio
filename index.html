@@ -334,9 +334,15 @@ if (++deb_cont[i] &gt;= N_DEBOUNCE) {
 </form>
 <noscript><p>Ative o JavaScript para ver o e-mail.</p></noscript>
 </div>
-<div class="ph">
-<p><strong>Telefone / WhatsApp:</strong> <a href="https://wa.me/5531997749006" target="_blank" rel="noopener noreferrer"> (31) 99774-9006</a></p>
-<p class="muted">Mensagens pelo WhatsApp a qualquer horário. Ligações telefônicas somente fora do horário comercial.</p>
+<div id="phone-box" class="ph">
+<p class="muted">Para evitar robôs de spam, resolva a conta para ver o telefone.</p>
+<form id="phone-chk">
+<label for="phone-ans" id="phone-q"></label>
+<input id="phone-ans" inputmode="numeric" autocomplete="off" aria-describedby="phone-msg">
+<button class="btn fill" type="submit">Mostrar telefone</button>
+<p id="phone-msg" role="status"></p>
+</form>
+<noscript><p>Ative o JavaScript para ver o telefone.</p></noscript>
 </div>
 <script>
 (function(){
@@ -350,6 +356,18 @@ document.getElementById('mail-box').innerHTML='<p><a href="mailto:'+m+'">'+m+'</
 }
 else{
 document.getElementById('msg').textContent='Resposta incorreta. Tente de novo.';
+}
+});
+})();
+(function(){
+var a=2+Math.floor(Math.random()*8),b=2+Math.floor(Math.random()*8),f=document.getElementById('phone-chk');
+document.getElementById('phone-q').textContent='Quanto é '+a+' + '+b+'?';
+f.addEventListener('submit',function(e){
+e.preventDefault();
+if(+document.getElementById('phone-ans').value===a+b){
+document.getElementById('phone-box').innerHTML='<p><strong>Telefone / WhatsApp:</strong> <a href="https://wa.me/5531997749006" target="_blank" rel="noopener noreferrer">(31) 99774-9006</a></p><p class="muted">Mensagens pelo WhatsApp a qualquer horário. Ligações telefônicas somente fora do horário comercial.</p>';
+}else{
+document.getElementById('phone-msg').textContent='Resposta incorreta. Tente de novo.';
 }
 });
 })();
