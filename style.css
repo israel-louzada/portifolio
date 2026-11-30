@@ -42,3 +42,22 @@ footer{padding:2rem 0;border-top:1px solid var(--line);color:var(--muted);font-s
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.hero svg path{animation:none;stroke-dashoffset:0}}
 input{background:var(--panel);border:1px solid var(--line);color:var(--text);border-radius:6px;padding:.6rem .8rem;font:inherit;width:6rem}
 button.btn{font:inherit;font-weight:600;cursor:pointer}#msg{color:var(--muted);margin:.5rem 0 0}
+
+/* Destaque para desenvolvimento web */
+.hero{padding:7.5rem 0 6.5rem}
+.hero-lead{font-size:clamp(1.25rem,2.5vw,1.65rem);line-height:1.4;font-weight:600;max-width:48rem;color:var(--text)}
+.web-project-intro{margin:1rem 0 1.5rem;padding:1.5rem 1.75rem;border:1px solid rgba(77,141,255,.45);border-left:4px solid var(--accent);border-radius:8px;background:linear-gradient(110deg,rgba(77,141,255,.13),rgba(77,141,255,.025))}
+.web-project-intro .eyebrow{font-size:.75rem;font-weight:700;letter-spacing:.12em;color:var(--accent)}
+.web-project-intro h3{font-size:1.55rem;margin:.35rem 0 .25rem}
+.web-project-intro p{margin:0;color:var(--muted)}
+.service-intro{font-size:1.15rem;max-width:54rem}
+.service-web-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem;margin:2rem 0}
+.service-web-card{position:relative;padding:1.5rem;border:1px solid var(--line);border-radius:8px;background:var(--panel);overflow:hidden}
+.service-web-card:before{content:"";position:absolute;inset:0 auto 0 0;width:3px;background:var(--accent)}
+.service-web-card .service-number{font:600 .8rem var(--mono);color:var(--accent)}
+.service-web-card h3{margin:.5rem 0;font-size:1.2rem}
+.service-web-card p{margin:0;color:var(--muted);font-size:.98rem}
+.service-cta{margin:1.5rem 0 3rem}
+.other-services{border-top:1px solid var(--line);padding-top:1.5rem}
+.other-services>h3{margin-top:0}
+@media(max-width:38rem){.service-web-grid{grid-template-columns:1fr}.hero{padding:5.5rem 0 4.5rem}}
