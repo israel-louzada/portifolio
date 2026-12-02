@@ -3,6 +3,9 @@
 <html lang="pt-BR">
 <head>
 <meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="theme-color" content="#0c111b">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Israel Louzada — Desenvolvimento Web e Eletrônica</title>
 <meta name="description" content="Portfólio de Israel Louzada: criação de sites, sistemas web, projetos de eletrônica, PCB Design no KiCad e programação de microcontroladores.">
@@ -10,6 +13,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css?v=20261202-redesign">
+<script src="portfolio.js" defer></script>
 </head>
 <body>
 
@@ -34,7 +38,7 @@
 <p class="hero-lead">Desenvolvo sites personalizados para apresentar seu negócio, valorizar seus serviços e facilitar o contato com seus clientes.</p>
 <div class="hero-actions"><a class="btn fill" href="#projetos-web">Conhecer projetos ↓</a><a class="btn" href="#contato">Solicitar proposta ↗</a></div>
 <p class="hero-note">Design sob medida · Experiência mobile · Publicação na nuvem</p>
-</div><div class="hero-preview"><a href="#demonstracao-fotografia"><img src="fotografia-cinematic.webp" alt="Prévia do projeto de fotografia"></a><a href="#evora-odontologia"><img src="evora-experiencia.png" alt="Prévia do projeto Évora"></a><a href="#brasa-burger"><img src="brasa-burger-site.webp" alt="Prévia do projeto Brasa Burger"></a><span>PROJETOS DEMONSTRATIVOS / 2026</span></div></div></section>
+</div><div class="hero-preview"><a href="#demonstracao-fotografia"><img src="fotografia-cinematic.webp" alt="Prévia do projeto de fotografia" fetchpriority="high" decoding="async"></a><a href="#evora-odontologia"><img src="evora-experiencia.png" alt="Prévia do projeto Évora" loading="lazy" decoding="async"></a><a href="#brasa-burger"><img src="brasa-burger-site.webp" alt="Prévia do projeto Brasa Burger" loading="lazy" decoding="async"></a><span>PROJETOS DEMONSTRATIVOS / 2026</span></div></div></section>
 <section id="projetos"><div class="wrap"><div id="projetos-web" class="section-heading"><span class="eyebrow">TRABALHOS SELECIONADOS</span><h2>Design que atende a um propósito.</h2><p>Três projetos demonstrativos publicados, em segmentos diferentes. Explore cada experiência diretamente no navegador.</p></div>
 <div class="case-grid"><article class="web-case" id="demonstracao-fotografia">
 <div class="case-media"><figure><img src="fotografia-cinematic.webp" alt="Seção cinematográfica com fotografia de casamento" loading="lazy" decoding="async"></figure><figure><img src="fotografia-wedding.webp" alt="Composição editorial de fotografias" loading="lazy" decoding="async"></figure></div>
@@ -52,20 +56,20 @@
 <article class="proj" id="abajour">
 <div>
 <figure class="photo">
-<img src="abajour-foto-2.webp" alt="Outra foto do abajour montado, com os LEDs acesos" width="1100" height="619" loading="lazy">
+<img src="abajour-foto-2.webp" alt="Outra foto do abajour montado, com os LEDs acesos" width="1100" height="619" loading="lazy" decoding="async">
 </figure>
 <figure class="sheet">
-<img src="abajour-pcb-cobre.webp" alt="Layout da face de cobre da PCB do abajour, 90 por 53 milímetros" width="1105" height="668">
+<img src="abajour-pcb-cobre.webp" alt="Layout da face de cobre da PCB do abajour, 90 por 53 milímetros" width="1105" height="668" loading="lazy" decoding="async">
 <figcaption>PCB do abajour, face de cobre (exportada do KiCad)</figcaption>
 </figure>
 <figure class="sheet">
-<img src="abajour-esquematico.webp" alt="Esquemático do abajour com NE555, transistor BC337 e nove LEDs" width="1600" height="1104" loading="lazy">
+<img src="abajour-esquematico.webp" alt="Esquemático do abajour com NE555, transistor BC337 e nove LEDs" width="1600" height="1104" loading="lazy" decoding="async">
 <figcaption>Esquemático do abajour</figcaption>
 </figure>
 </div>
 
 <div>
-<h3 style="margin-top:0">Abajour eletrônico</h3>
+<h3>Abajour eletrônico</h3>
 <p>Abajour com nove LEDs controlado por um circuito com NE555, que aciona os LEDs por um transistor BC337. O brilho é ajustado por um potenciômetro externo ligado a um conector na placa. Projeto acadêmico do CEFET-MG, sem microcontrolador.</p>
 <dl>
 <dt>Objetivo</dt>
@@ -88,18 +92,18 @@
 <article class="proj" id="piano">
 <div>
 <figure class="sheet">
-<img src="piano-pcb-cobre.webp" alt="Layout da face de cobre da PCB do piano eletrônico, 85 por 55 milímetros" width="1047" height="693" loading="lazy">
+<img src="piano-pcb-cobre.webp" alt="Layout da face de cobre da PCB do piano eletrônico, 85 por 55 milímetros" width="1047" height="693" loading="lazy" decoding="async">
 <figcaption>PCB do piano, face de cobre (exportada do KiCad)</figcaption>
 </figure>
 <figure class="sheet">
-<img src="piano-pcb-silk.webp" alt="Serigrafia da PCB do piano com a posição dos componentes" width="1047" height="693" loading="lazy">
+<img src="piano-pcb-silk.webp" alt="Serigrafia da PCB do piano com a posição dos componentes" width="1047" height="693" loading="lazy" decoding="async">
 <figcaption>Serigrafia da face de componentes</figcaption>
 </figure>
 
 </div>
 
 <div>
-<h3 style="margin-top:0">Piano eletrônico</h3>
+<h3>Piano eletrônico</h3>
 <p>Piano de oito teclas, de DÓ a DÓ, baseado em um NE555. Projeto acadêmico em que os alunos partiram de um esquemático fornecido. Não usa microcontrolador. A inclusão de um alto-falante está prevista como melhoria futura.</p>
 <dl>
 <dt>Objetivo</dt>
@@ -121,7 +125,7 @@
 <article class="proj" id="roleta">
 <div>
 <figure class="photo">
-<img src="roleta-foto.webp" alt="Placa da roleta ligada, com os dois displays de 7 segmentos mostrando 00" width="900" height="450">
+<img src="roleta-foto.webp" alt="Placa da roleta ligada, com os dois displays de 7 segmentos mostrando 00" width="900" height="450" loading="lazy" decoding="async">
 <figcaption>Placa da roleta (fornecida pela escola) ligada, contagem em 00</figcaption>
 </figure>
 
@@ -143,7 +147,7 @@ if (++deb_cont[i] &gt;= N_DEBOUNCE) {
 </div>
 
 <div>
-<h3 style="margin-top:0">Roleta eletrônica com MSP430</h3>
+<h3>Roleta eletrônica com MSP430</h3>
 <p>Sistema de contagem de público de um estádio com três roletas, em microcontrolador MSP430G2553. Projeto de programação feito em dupla, na disciplina de Sistemas Digitais II. A placa foi fornecida pelo departamento da escola (DEEB/CEFET-MG); eu não projetei o hardware.</p>
 <dl>
 <dt>Objetivo</dt>
@@ -272,54 +276,26 @@ if (++deb_cont[i] &gt;= N_DEBOUNCE) {
 <span class="eyebrow">VAMOS CONVERSAR</span><h2>Seu próximo projeto começa aqui.</h2>
 <p>Conte um pouco sobre seu negócio e o que você gostaria de construir. Podemos conversar sobre as possibilidades e definir uma proposta personalizada.</p><a class="btn fill" href="#phone-box">Entrar em contato pelo WhatsApp ↓</a>
 <div id="mail-box">
-<p class="muted">Para evitar robôs de spam, resolva a conta para ver o e-mail.</p>
+<p class="muted">Para dificultar a coleta automática de contatos, resolva a conta para ver o e-mail.</p>
 <form id="chk">
 <label for="ans" id="q"></label>
-<input id="ans" inputmode="numeric" autocomplete="off" aria-describedby="msg">
+<input required maxlength="2" pattern="[0-9]{1,2}" id="ans" inputmode="numeric" autocomplete="off" aria-describedby="msg">
 <button class="btn fill" type="submit">Mostrar e-mail</button>
 <p id="msg" role="status"></p>
 </form>
 <noscript><p>Ative o JavaScript para ver o e-mail.</p></noscript>
 </div>
 <div id="phone-box" class="ph">
-<p class="muted">Para evitar robôs de spam, resolva a conta para ver o telefone.</p>
+<p class="muted">Para dificultar a coleta automática de contatos, resolva a conta para ver o telefone.</p>
 <form id="phone-chk">
 <label for="phone-ans" id="phone-q"></label>
-<input id="phone-ans" inputmode="numeric" autocomplete="off" aria-describedby="phone-msg">
+<input required maxlength="2" pattern="[0-9]{1,2}" id="phone-ans" inputmode="numeric" autocomplete="off" aria-describedby="phone-msg">
 <button class="btn fill" type="submit">Mostrar telefone</button>
 <p id="phone-msg" role="status"></p>
 </form>
 <noscript><p>Ative o JavaScript para ver o telefone.</p></noscript>
 </div>
-<script>
-(function(){
-var a=2+Math.floor(Math.random()*8),b=2+Math.floor(Math.random()*8),f=document.getElementById('chk');
-document.getElementById('q').textContent='Quanto é '+a+' + '+b+'?';
-f.addEventListener('submit',function(e){
-e.preventDefault();
-if(+document.getElementById('ans').value===a+b){
-var m=atob('aXNyYWVsLmxvdXphZGEuZWxldHJvbmljYUBnbWFpbC5jb20=');
-document.getElementById('mail-box').innerHTML='<p><a href="mailto:'+m+'">'+m+'</a></p>';
-}
-else{
-document.getElementById('msg').textContent='Resposta incorreta. Tente de novo.';
-}
-});
-})();
-(function(){
-var a=2+Math.floor(Math.random()*8),b=2+Math.floor(Math.random()*8),f=document.getElementById('phone-chk');
-document.getElementById('phone-q').textContent='Quanto é '+a+' + '+b+'?';
-f.addEventListener('submit',function(e){
-e.preventDefault();
-if(+document.getElementById('phone-ans').value===a+b){
-var n=atob('NTUzMTk5Nzc0OTAwNg=='),p=atob('KDMxKSA5OTc3NC05MDA2');
-document.getElementById('phone-box').innerHTML='<p><strong>Telefone / WhatsApp:</strong> <a href="https://wa.me/'+n+'" target="_blank" rel="noopener noreferrer">'+p+'</a></p><p class="muted">Mensagens pelo WhatsApp a qualquer horário. Ligações telefônicas somente fora do horário comercial.</p>';
-}else{
-document.getElementById('phone-msg').textContent='Resposta incorreta. Tente de novo.';
-}
-});
-})();
-</script>
+
 </div>
 </section>
 </main>
@@ -329,23 +305,7 @@ document.getElementById('phone-msg').textContent='Resposta incorreta. Tente de n
   <span class="contact-tooltip">Vamos conversar?</span>
   <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20.52 3.48A11.86 11.86 0 0 0 12.08 0C5.5 0 .15 5.35.15 11.93c0 2.1.55 4.15 1.6 5.96L.05 24l6.27-1.64a11.9 11.9 0 0 0 5.75 1.47h.01c6.58 0 11.93-5.35 11.93-11.93 0-3.19-1.24-6.19-3.49-8.42ZM12.08 21.8h-.01a9.9 9.9 0 0 1-5.04-1.38l-.36-.21-3.72.97.99-3.63-.24-.37a9.88 9.88 0 0 1-1.52-5.25c0-5.46 4.44-9.9 9.91-9.9a9.83 9.83 0 0 1 7.01 2.91 9.83 9.83 0 0 1 2.9 7.02c0 5.46-4.44 9.9-9.92 9.9Zm5.43-7.41c-.3-.15-1.77-.87-2.05-.97-.28-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.47-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.49s1.07 2.89 1.22 3.09c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.5 1.69.64.71.23 1.36.2 1.87.12.57-.08 1.77-.72 2.02-1.42.25-.7.25-1.3.17-1.42-.07-.13-.27-.2-.57-.35Z"/></svg>
 </a>
-<script>
-(function(){
-  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  var items = document.querySelectorAll('.proj, .service-web-card, .cols > div, #sobre .wrap, #habilidades .wrap');
-  if (reduce || !('IntersectionObserver' in window)) return;
-  items.forEach(function(item){ item.classList.add('reveal'); });
-  var observer = new IntersectionObserver(function(entries){
-    entries.forEach(function(entry){
-      if(entry.isIntersecting){
-        entry.target.classList.add('is-visible');
-        observer.unobserve(entry.target);
-      }
-    });
-  }, {threshold:0.04, rootMargin:'0px 0px -35px 0px'});
-  items.forEach(function(item){ observer.observe(item); });
-})();
-</script>
+
 
 <footer>
 <div class="wrap">© 2026 Israel Louzada · Desenvolvimento web e eletrônica.</div>
