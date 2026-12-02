@@ -9,7 +9,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=20261130-premium">
+<link rel="stylesheet" href="style.css?v=20261202-redesign">
 </head>
 <body>
 
@@ -17,167 +17,40 @@
 
 <header class="top">
 <div class="wrap">
-<b>Israel Louzada</b>
+<a class="brand" href="#"><span class="brand-mark">IL</span> Israel Louzada</a>
 <nav aria-label="Principal">
-<a href="#sobre">Sobre</a>
 <a href="#projetos">Projetos</a>
-<a href="#habilidades">Habilidades</a>
 <a href="#servicos">Serviços</a>
-<a href="#contato">Contato</a>
+<a href="#sobre">Sobre</a>
+<a class="nav-cta" href="#contato">Contato ↗</a>
 </nav>
 </div>
 </header>
 
 <main>
-<section class="hero" aria-labelledby="nome">
-<svg viewBox="0 0 600 380" aria-hidden="true">
-<path d="M20 340H180L230 290H400L450 240H560"/>
-<path d="M20 250H120L170 200H330L380 150H560"/>
-<path d="M60 80H260L310 130H430L480 80H560"/>
-<circle cx="560" cy="240" r="9"/>
-<circle cx="560" cy="150" r="9"/>
-<circle cx="560" cy="80" r="9"/>
-</svg>
-<div class="wrap">
-<h1 id="nome">Israel Louzada</h1>
-<p class="sub">Desenvolvedor Web · Criação de Sites · Estudante de Eletrônica no CEFET-MG</p>
-<p class="hero-lead">Crio sites profissionais para empresas, clínicas e comércios que querem fortalecer sua presença na internet, apresentar seus serviços e conquistar novos clientes.</p>
-<p>Desenvolvo páginas institucionais, landing pages e soluções web sob medida, com design responsivo, navegação clara e foco em transformar visitantes em contatos. Também estudo Eletrônica no CEFET-MG e desenvolvo projetos acadêmicos de hardware e sistemas embarcados.</p>
-<a class="btn fill" href="#projetos-web">Ver sites desenvolvidos</a>
-<a class="btn" href="#contato">Solicitar um orçamento</a>
-</div>
-</section>
-
-<section id="sobre">
-<div class="wrap">
-<h2>Sobre mim</h2>
-<p>Meu foco profissional é o desenvolvimento de sites para empresas, clínicas e pequenos negócios. Crio páginas que apresentam a marca, organizam informações importantes e facilitam o contato de clientes pelo WhatsApp.</p>
-<p>Tenho experiência prática com HTML, CSS e JavaScript, incluindo sites institucionais, landing pages e uma aplicação de pedidos com painel administrativo e API publicada na nuvem. Também sou estudante do curso técnico em Eletrônica Integrado no CEFET-MG, onde desenvolvo projetos de PCB, circuitos e programação de microcontroladores.</p>
-</div>
-</section>
-
-<section id="projetos">
-<div class="wrap">
-<h2>Projetos</h2>
-<div class="web-project-intro" id="projetos-web"><span class="eyebrow">PORTFÓLIO DE DESENVOLVIMENTO WEB</span><h3>Sites e soluções web que desenvolvi</h3><p>Projetos com foco em apresentação profissional, experiência do usuário e geração de contatos e pedidos.</p></div>
-<article class="proj" id="brasa-burger">
-<div>
-<figure class="photo">
-<img src="brasa-burger-site.webp" alt="Página inicial do site da hamburgueria Brasa Burger, com destaque para o hambúrguer e acesso ao cardápio" width="640" height="309" loading="lazy">
-<figcaption>Site público da Brasa Burger</figcaption>
-</figure>
-<figure class="photo">
-<img src="brasa-burger-admin.webp" alt="Painel administrativo da Brasa Burger com resumo dos pedidos, indicadores e filtros" width="640" height="373" loading="lazy">
-<figcaption>Painel administrativo para acompanhamento dos pedidos</figcaption>
-</figure>
-<div class="ph">
-<strong>Projeto publicado</strong>
-<p><a class="btn fill" href="https://brasa-burger-api.israel-louzada-eletronica.workers.dev/" target="_blank" rel="noopener noreferrer">Acessar site</a></p>
-<p><a class="btn fill" href="https://brasa-burger-api.israel-louzada-eletronica.workers.dev/admin/" target="_blank" rel="noopener noreferrer">Acessar painel administrativo</a></p>
-</div>
-</div>
-<div>
-<h3 style="margin-top:0">Brasa Burger — site de pedidos e painel administrativo</h3>
-<p>Aplicação web desenvolvida como projeto demonstrativo para uma hamburgueria. O site apresenta o cardápio e permite ao cliente montar o pedido para encaminhá-lo pelo WhatsApp. O sistema também conta com um painel administrativo para acompanhar os pedidos recebidos.</p>
-<dl>
-<dt>Site do cliente</dt>
-<dd>Vitrine digital, navegação pelo cardápio e fluxo de montagem do pedido.</dd>
-<dt>Painel administrativo</dt>
-<dd>Resumo dos pedidos, indicadores do dia, filtros por status, pagamento e data, além do acompanhamento das etapas de preparação.</dd>
-<dt>Backend</dt>
-<dd>API publicada em Cloudflare Workers, permitindo que o serviço permaneça disponível remotamente, sem depender do computador de desenvolvimento ligado.</dd>
-<dt>Objetivo</dt>
-<dd>Desenvolver uma solução prática para aproximar o comércio local de seus clientes e organizar o recebimento de pedidos.</dd>
-<dt>Observação</dt>
-<dd>Projeto demonstrativo. A integração com gateway de pagamento on-line não está habilitada nesta versão.</dd>
-</dl>
-<span class="tag">HTML</span>
-<span class="tag">CSS</span>
-<span class="tag">JavaScript</span>
-<span class="tag">Cloudflare Workers</span>
-<span class="tag">API REST</span>
-<span class="tag">GitHub</span>
-</div>
-</article>
-
-
-<article class="proj" id="evora-odontologia">
-<div>
-<div class="evora-gallery" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:16px;margin-bottom:20px">
-<figure style="margin:0;min-width:0">
-<img src="evora-experiencia.png" alt="Captura da seção A experiência ÉVORA" loading="lazy" style="display:block;width:100%;height:auto;object-fit:contain">
-<figcaption style="font-size:.85rem;margin-top:8px">Experiência da clínica</figcaption>
-</figure>
-<figure style="margin:0;min-width:0">
-<img src="evora-ambiente.png" alt="Captura da seção Estrutura e ambiente da ÉVORA" loading="lazy" style="display:block;width:100%;height:auto;object-fit:contain">
-<figcaption style="font-size:.85rem;margin-top:8px">Estrutura e ambiente</figcaption>
-</figure>
-</div>
-<div class="ph">
-<strong>Projeto publicado</strong>
-<p><a class="btn fill" href="https://evora-odontologia.pages.dev/" target="_blank" rel="noopener noreferrer">Visualizar site da ÉVORA</a></p>
-</div>
-</div>
-<div>
-<h3 style="margin-top:0">ÉVORA Odontologia — landing page institucional</h3>
-<p>Landing page desenvolvida para demonstrar uma presença digital moderna para um consultório odontológico. O projeto utiliza uma identidade visual minimalista em tons de azul e branco, com tipografia elegante, animações e organização responsiva das informações.</p>
-<dl>
-<dt>Estrutura</dt>
-<dd>Apresentação da clínica, tratamentos, experiência, profissional, ambiente, avaliações demonstrativas e localização.</dd>
-<dt>Interatividade</dt>
-<dd>Animações de entrada e rolagem, navegação adaptada para dispositivos móveis e botões de contato direcionados ao WhatsApp com mensagem pré-preenchida.</dd>
-<dt>Publicação</dt>
-<dd>Hospedado no Cloudflare Pages e versionado no GitHub.</dd>
-<dt>Observação</dt>
-<dd>Projeto demonstrativo. Nome, profissional, endereço e avaliações são fictícios e devem ser substituídos antes de qualquer uso comercial.</dd>
-</dl>
-<span class="tag">HTML</span>
-<span class="tag">CSS</span>
-<span class="tag">JavaScript</span>
-<span class="tag">Cloudflare Pages</span>
-<span class="tag">GitHub</span>
-</div>
-</article>
-
-
-
-<article class="proj" id="demonstracao-fotografia">
-<div>
-<figure class="photo">
-<img src="fotografia-cinematic.webp" alt="Seção cinematográfica do site demonstrativo de fotografia de casamentos" loading="lazy" style="width:100%;height:auto">
-<figcaption>Experiência visual cinematográfica</figcaption>
-</figure>
-<figure class="photo">
-<img src="fotografia-wedding.webp" alt="Seção Wedding com composição editorial de três fotografias" loading="lazy" style="width:100%;height:auto">
-<figcaption>Apresentação editorial de casamentos</figcaption>
-</figure>
-<div class="ph">
-<strong>Projeto publicado</strong>
-<p><a class="btn fill" href="https://demonstracao-fotografia.pages.dev/" target="_blank" rel="noopener noreferrer">Visualizar site demonstrativo</a></p>
-</div>
-</div>
-<div>
-<h3 style="margin-top:0">Demonstração Fotografia — site premium</h3>
-<p>Site demonstrativo desenvolvido para fotógrafos de casamentos, com identidade visual editorial, tipografia elegante e foco na valorização das fotografias.</p>
-<dl>
-<dt>Experiência visual</dt><dd>Introdução animada, transições cinematográficas e animações durante a rolagem.</dd>
-<dt>Interatividade</dt><dd>Galerias interativas, navegação responsiva e contato pelo WhatsApp.</dd>
-<dt>Publicação</dt><dd>Cloudflare Pages, com versionamento no GitHub.</dd>
-<dt>Personalização</dt><dd>Projeto demonstrativo com imagens ilustrativas. Textos, cores e identidade visual podem ser adaptados à marca do cliente.</dd>
-</dl>
-<span class="tag">React</span>
-<span class="tag">Vite</span>
-<span class="tag">GSAP</span>
-<span class="tag">CSS</span>
-<span class="tag">Cloudflare Pages</span>
-</div>
-</article>
-
+<section class="hero" aria-labelledby="nome"><div class="wrap hero-grid"><div>
+<span class="eyebrow">ISRAEL LOUZADA / DESENVOLVIMENTO WEB</span>
+<h1 id="nome">Sua marca merece<br>uma presença digital <em>à altura.</em></h1>
+<p class="hero-lead">Desenvolvo sites personalizados para apresentar seu negócio, valorizar seus serviços e facilitar o contato com seus clientes.</p>
+<div class="hero-actions"><a class="btn fill" href="#projetos-web">Conhecer projetos ↓</a><a class="btn" href="#contato">Solicitar proposta ↗</a></div>
+<p class="hero-note">Design sob medida · Experiência mobile · Publicação na nuvem</p>
+</div><div class="hero-preview"><a href="#demonstracao-fotografia"><img src="fotografia-cinematic.webp" alt="Prévia do projeto de fotografia"></a><a href="#evora-odontologia"><img src="evora-experiencia.png" alt="Prévia do projeto Évora"></a><a href="#brasa-burger"><img src="brasa-burger-site.webp" alt="Prévia do projeto Brasa Burger"></a><span>PROJETOS DEMONSTRATIVOS / 2026</span></div></div></section>
+<section id="projetos"><div class="wrap"><div id="projetos-web" class="section-heading"><span class="eyebrow">TRABALHOS SELECIONADOS</span><h2>Design que atende a um propósito.</h2><p>Três projetos demonstrativos publicados, em segmentos diferentes. Explore cada experiência diretamente no navegador.</p></div>
+<div class="case-grid"><article class="web-case" id="demonstracao-fotografia">
+<div class="case-media"><figure><img src="fotografia-cinematic.webp" alt="Seção cinematográfica com fotografia de casamento" loading="lazy" decoding="async"></figure><figure><img src="fotografia-wedding.webp" alt="Composição editorial de fotografias" loading="lazy" decoding="async"></figure></div>
+<div class="case-body"><span class="eyebrow">01 / FOTOGRAFIA · SITE INSTITUCIONAL</span><h3>Demonstração Fotografia</h3><p>Uma experiência editorial e cinematográfica para valorizar o trabalho de fotógrafos de casamento.</p><p class="case-features">Abertura animada · Galerias interativas · WhatsApp</p><p class="case-tech">React · Vite · GSAP</p><div class="case-actions"><a class="btn fill" href="https://demonstracao-fotografia.pages.dev/" target="_blank" rel="noopener noreferrer">Explorar site ↗</a></div></div></article>
+<article class="web-case" id="evora-odontologia">
+<div class="case-media"><figure><img src="evora-experiencia.png" alt="Seção de experiência da clínica" loading="lazy" decoding="async"></figure><figure><img src="evora-ambiente.png" alt="Estrutura e ambiente da clínica" loading="lazy" decoding="async"></figure></div>
+<div class="case-body"><span class="eyebrow">02 / SAÚDE · LANDING PAGE</span><h3>Évora Odontologia</h3><p>Uma presença digital elegante para apresentar tratamentos, estrutura e diferenciais de uma clínica.</p><p class="case-features">Design responsivo · Animações · Contato direto</p><p class="case-tech">HTML · CSS · JavaScript</p><div class="case-actions"><a class="btn fill" href="https://evora-odontologia.pages.dev/" target="_blank" rel="noopener noreferrer">Explorar site ↗</a></div></div></article>
+<article class="web-case" id="brasa-burger">
+<div class="case-media"><figure><img src="brasa-burger-site.webp" alt="Cardápio digital Brasa Burger" loading="lazy" decoding="async"></figure><figure><img src="brasa-burger-admin.webp" alt="Painel administrativo de pedidos" loading="lazy" decoding="async"></figure></div>
+<div class="case-body"><span class="eyebrow">03 / ALIMENTAÇÃO · APLICAÇÃO WEB</span><h3>Brasa Burger</h3><p>Cardápio digital com montagem de pedidos e painel administrativo para organizar o atendimento.</p><p class="case-features">Pedidos via WhatsApp · Painel · API REST</p><p class="case-tech">JavaScript · Cloudflare Workers</p><div class="case-actions"><a class="btn fill" href="https://brasa-burger-api.israel-louzada-eletronica.workers.dev/" target="_blank" rel="noopener noreferrer">Explorar site ↗</a><a class="btn" href="https://brasa-burger-api.israel-louzada-eletronica.workers.dev/admin/" target="_blank" rel="noopener noreferrer">Painel administrativo ↗</a></div><small>Pagamento on-line não integrado nesta demonstração.</small></div></article></div>
+</div></section>
+<section id="processo"><div class="wrap"><span class="eyebrow">DO CONCEITO À PUBLICAÇÃO</span><h2>Como desenvolvo seu site</h2><div class="process-grid"><div><span class="eyebrow">01</span><h3>Entendimento</h3><p>Conversamos sobre sua marca, público e objetivos.</p></div><div><span class="eyebrow">02</span><h3>Proposta visual</h3><p>Apresento uma direção de design e estrutura para o projeto.</p></div><div><span class="eyebrow">03</span><h3>Desenvolvimento</h3><p>Construo o site e ajusto os detalhes com seu feedback.</p></div><div><span class="eyebrow">04</span><h3>Publicação</h3><p>Após aprovação, preparo a versão final para publicação.</p></div></div></div></section>
+<section id="sobre"><div class="wrap about-grid"><div><span class="eyebrow">QUEM DESENVOLVE</span><h2>Israel Louzada</h2><p>Sou desenvolvedor web e estudante do curso técnico integrado em Eletrônica no CEFET-MG. Uno programação, design e raciocínio técnico para criar experiências digitais funcionais e personalizadas.</p><p>Meu foco é construir sites que representem a identidade de cada negócio, com atenção aos detalhes e comunicação clara durante o desenvolvimento.</p></div><div class="about-facts"><strong>CEFET-MG</strong><p>Formação técnica em andamento</p><strong>3 projetos web publicados</strong><p>Demonstrações navegáveis</p><strong>Desenvolvimento personalizado</strong><p>Do planejamento à publicação</p></div></div></section>
+<section id="eletronica"><div class="wrap"><span class="eyebrow">FORMAÇÃO E TECNOLOGIA</span><h2>Projetos de eletrônica</h2><p class="muted">Trabalhos acadêmicos que complementam minha formação técnica.</p><details class="technical-details"><summary>Explorar projetos acadêmicos e programação</summary>
 <article class="proj" id="abajour">
 <div>
-<figure class="photo">
-<img src="abajour-foto-2.webp" alt="Outra foto do abajour montado, com os LEDs acesos" width="1100" height="619" loading="lazy">
-</figure>
 <figure class="photo">
 <img src="abajour-foto-2.webp" alt="Outra foto do abajour montado, com os LEDs acesos" width="1100" height="619" loading="lazy">
 </figure>
@@ -222,9 +95,7 @@
 <img src="piano-pcb-silk.webp" alt="Serigrafia da PCB do piano com a posição dos componentes" width="1047" height="693" loading="lazy">
 <figcaption>Serigrafia da face de componentes</figcaption>
 </figure>
-<div class="ph">
-<span class="pend">Pendentes:</span> foto da placa montada (<code>piano-foto.webp</code>) e esquemático exportado do KiCad (<code>piano-esquematico.webp</code>).
-</div>
+
 </div>
 
 <div>
@@ -311,6 +182,7 @@ if (++deb_cont[i] &gt;= N_DEBOUNCE) {
 <tr><td>Soma de ímpares</td><td>Assembly</td><td>Sub-rotina com a análise passo a passo em planilha do Excel.</td></tr>
 </tbody>
 </table>
+</details>
 </div>
 </section>
 
@@ -397,8 +269,8 @@ if (++deb_cont[i] &gt;= N_DEBOUNCE) {
 
 <section id="contato">
 <div class="wrap">
-<h2>Contato</h2>
-<p>Conte o que você precisa e eu respondo dizendo se consigo atender.</p>
+<span class="eyebrow">VAMOS CONVERSAR</span><h2>Seu próximo projeto começa aqui.</h2>
+<p>Conte um pouco sobre seu negócio e o que você gostaria de construir. Podemos conversar sobre as possibilidades e definir uma proposta personalizada.</p><a class="btn fill" href="#phone-box">Entrar em contato pelo WhatsApp ↓</a>
 <div id="mail-box">
 <p class="muted">Para evitar robôs de spam, resolva a conta para ver o e-mail.</p>
 <form id="chk">
@@ -470,13 +342,13 @@ document.getElementById('phone-msg').textContent='Resposta incorreta. Tente de n
         observer.unobserve(entry.target);
       }
     });
-  }, {threshold:0.12, rootMargin:'0px 0px -35px 0px'});
+  }, {threshold:0.04, rootMargin:'0px 0px -35px 0px'});
   items.forEach(function(item){ observer.observe(item); });
 })();
 </script>
 
 <footer>
-<div class="wrap">© 2026 Israel Louzada. Projetos acadêmicos do curso técnico em Eletrônica do CEFET-MG.</div>
+<div class="wrap">© 2026 Israel Louzada · Desenvolvimento web e eletrônica.</div>
 </footer>
 
 </body>
