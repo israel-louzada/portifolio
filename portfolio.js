@@ -20,7 +20,7 @@ f.addEventListener('submit',function(e){
 e.preventDefault();
 if(+document.getElementById('phone-ans').value===a+b){
 var n=atob('NTUzMTk5Nzc0OTAwNg=='),p=atob('KDMxKSA5OTc3NC05MDA2');
-var link=document.createElement('a'); link.href='https://wa.me/'+n; link.target='_blank'; link.rel='noopener noreferrer'; link.textContent=p; var note=document.createElement('p'); note.className='muted'; note.textContent='Mensagens pelo WhatsApp a qualquer horário. Ligações telefônicas somente fora do horário comercial.'; document.getElementById('phone-box').replaceChildren(link,note);
+var link=document.createElement('a'); link.href='https://wa.me/'+n+'?text=Ol%C3%A1!%20Conheci%20seu%20trabalho%20pelo%20portf%C3%B3lio%20e%20gostaria%20de%20saber%20mais%20sobre%20o%20desenvolvimento%20de%20um%20site%20personalizado%20para%20meu%20neg%C3%B3cio.'; link.target='_blank'; link.rel='noopener noreferrer'; link.textContent=p; var note=document.createElement('p'); note.className='muted'; note.textContent='Mensagens pelo WhatsApp a qualquer horário. Ligações telefônicas somente fora do horário comercial.'; document.getElementById('phone-box').replaceChildren(link,note);
 }else{
 document.getElementById('phone-msg').textContent='Resposta incorreta. Tente de novo.';
 }
